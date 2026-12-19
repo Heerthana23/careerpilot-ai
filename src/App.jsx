@@ -20,7 +20,9 @@ const initialJobs = [
 ];
 
 const PROFILE_STORAGE_KEY = "careerpilot_profile";
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000";
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL ||
+  "https://careerpilot-ai-backend-two.vercel.app";
 
 // Profile fields are stored as text by CareerProfile.jsx, but older versions
 // may store them as arrays. Always normalize before using array methods.
